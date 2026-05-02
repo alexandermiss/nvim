@@ -3,7 +3,7 @@ return {
   ft = { "java" },
   dependencies = {
     "neovim/nvim-lspconfig",
-    "williamboman/mason.nvim",
+    "mason-org/mason.nvim",
     "jayp0521/mason-nvim-dap.nvim",
   },
 }

@@ -1,5 +1,5 @@
 return {
-  "echasnovski/mini.comment",
+  "nvim-mini/mini.comment",
   opts = function(_, opts)
     local sql_filetypes = { sql = true, sqlanywhere = true, mysql = true, plsql = true, dbout = false }
 

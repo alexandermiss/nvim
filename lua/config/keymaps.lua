@@ -12,3 +12,9 @@ map("n", "<leader>gPb", "<cmd>DapToggleBreakpoint<cr>", { desc = "Toggle Breakpo
 map("n", "<leader>gPr", function()
   require("dap").repl.open()
 end, { desc = "Open DAP REPL" })
+
+vim.opt.spell = false
+
+-- vim.api.nvim_create_user_command("FlutterRun", function()
+--   vim.cmd("FlutterRunEnv")
+-- end, {})

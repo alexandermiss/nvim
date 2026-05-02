@@ -1,4 +1,5 @@
 local sql_ft = { "sql", "mysql", "plsql" }
+local md_ft = { "md" }
 
 return {
   {
@@ -32,6 +33,10 @@ return {
             },
           },
         },
+
+        marksman = {
+          filetypes = {}, -- no se activa en ningún filetype
+        },
       },
     },
   },
@@ -57,8 +62,27 @@ return {
           end, opts.linters_by_ft[ft])
         end
       end
+
+      if opts.linters_by_ft ~= nil and type(opts.linters_by_ft["md"]) == "table" then
+        opts.linters_by_ft["md"] = vim.tbl_filter(function(linter)
+          return linter ~= "markdownlint"
+        end, opts.linters_by_ft["md"])
+      end
     end,
   },
+
+  -- Delete markdownlint in none-ls
+  -- {
+  --   "nvimtools/none-ls.nvim",
+  --   opts = function(_, opts)
+  --     local markdownlint = require("none-ls").builtins.diagnostics.markdownlint.with({
+  --       extra_args = { "--disable", "MD041" },
+  --     })
+  --
+  --     opts.sources = opts.sources or {}
+  --     table.insert(opts.sources, markdownlint)
+  --   end,
+  -- },
 
   -- Delete sqlfluff in conform.nvim
   {

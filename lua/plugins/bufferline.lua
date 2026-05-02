@@ -1,0 +1,43 @@
+-- return {
+--   "akinsho/bufferline.nvim",
+--   opts = {
+--     options = {
+--       mode = "tabs", -- solo muestra tabs reales
+--       show_buffer_close_icons = false,
+--       show_close_icon = false,
+--       always_show_bufferline = true,
+--     },
+--   },
+-- }
+
+return {
+  -- "akinsho/bufferline.nvim",
+  -- event = "VeryLazy",
+  -- opts = {
+  --   options = {
+  --     mode = "buffers", -- seguimos usando buffers (no tabs planos)
+  --     diagnostics = "nvim_lsp",
+  --     themable = true,
+  --     always_show_bufferline = false,
+  --     separator_style = "slant", -- estilo bonito
+  --     show_buffer_close_icons = false,
+  --     show_close_icon = false,
+  --     indicator = {
+  --       style = "underline",
+  --     },
+  --     -- 🔑 agrupación estilo AstroNvim
+  --     groups = {
+  --       options = {
+  --         toggle_hidden_on_enter = true,
+  --       },
+  --       items = {
+  --         require("bufferline.groups").builtin.pinned:with({ icon = "" }),
+  --         require("bufferline.groups").builtin.ungrouped,
+  --       },
+  --     },
+  --     -- mostrar buffers solo del tabpage actual (workspace)
+  --     enforce_regular_tabs = false,
+  --     sort_by = "insert_after_current",
+  --   },
+  -- },
+}
